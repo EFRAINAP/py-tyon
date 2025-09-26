@@ -1,0 +1,27 @@
+2025-09-26 06:54:20,307 - __main__ - INFO - 🚀 Iniciando Generador de Exámenes PDF
+2025-09-26 06:54:20,308 - src.utils.pdf_generator - INFO - ✅ PDF Generator inicializado
+2025-09-26 06:54:20,448 - src.utils.pdf_generator - ERROR - Error creando hoja de respuestas: '_io.BytesIO' object has no attribute 'format'
+2025-09-26 06:54:20,449 - __main__ - ERROR - ❌ Error: Error creando plantilla de examen
+2025-09-26 06:54:45,502 - __main__ - INFO - 🚀 Iniciando Generador de Exámenes PDF
+2025-09-26 06:54:45,502 - src.utils.pdf_generator - INFO - ✅ PDF Generator inicializado
+2025-09-26 06:54:45,539 - src.utils.pdf_generator - WARNING - Error generando QR code: '_io.BytesIO' object has no attribute 'format'
+2025-09-26 06:54:45,550 - src.utils.pdf_generator - INFO - ✅ Hoja de respuestas creada: output/exam_templates/TEST001.pdf
+2025-09-26 06:54:45,550 - src.utils.pdf_generator - INFO - ✅ Plantilla creada: output/exam_templates/TEST001.pdf
+2025-09-26 06:54:45,551 - __main__ - INFO - ✅ Plantilla rápida creada: output/exam_templates/TEST001.pdf
+2025-09-26 06:55:00,188 - __main__ - INFO - 🚀 Iniciando Generador de Exámenes PDF
+2025-09-26 06:55:00,189 - src.utils.pdf_generator - INFO - ✅ PDF Generator inicializado
+2025-09-26 06:55:00,236 - src.utils.pdf_generator - WARNING - Error generando QR code: '_io.BytesIO' object has no attribute 'format'
+2025-09-26 06:55:00,241 - src.utils.pdf_generator - INFO - ✅ Hoja de respuestas creada: output/exam_templates/math_exam.pdf
+2025-09-26 06:55:00,242 - __main__ - INFO - ✅ Examen personalizado creado: output/exam_templates/math_exam.pdf
+2025-09-26 06:55:31,926 - __main__ - INFO - 🚀 Iniciando Generador de Exámenes PDF
+2025-09-26 06:55:31,926 - src.utils.pdf_generator - INFO - ✅ PDF Generator inicializado
+2025-09-26 06:55:31,968 - src.utils.pdf_generator - WARNING - Error generando QR code: '_io.BytesIO' object has no attribute 'format'
+2025-09-26 06:55:31,979 - src.utils.pdf_generator - INFO - ✅ Hoja de respuestas creada: output/exam_templates/exam_PHYSICS_FINAL_version_A.pdf
+2025-09-26 06:55:31,979 - src.utils.pdf_generator - INFO - ✅ Versión A creada: output/exam_templates/exam_PHYSICS_FINAL_version_A.pdf
+2025-09-26 06:55:32,012 - src.utils.pdf_generator - WARNING - Error generando QR code: '_io.BytesIO' object has no attribute 'format'
+2025-09-26 06:55:32,020 - src.utils.pdf_generator - INFO - ✅ Hoja de respuestas creada: output/exam_templates/exam_PHYSICS_FINAL_version_B.pdf
+2025-09-26 06:55:32,020 - src.utils.pdf_generator - INFO - ✅ Versión B creada: output/exam_templates/exam_PHYSICS_FINAL_version_B.pdf
+2025-09-26 06:55:32,055 - src.utils.pdf_generator - WARNING - Error generando QR code: '_io.BytesIO' object has no attribute 'format'
+2025-09-26 06:55:32,062 - src.utils.pdf_generator - INFO - ✅ Hoja de respuestas creada: output/exam_templates/exam_PHYSICS_FINAL_version_C.pdf
+2025-09-26 06:55:32,062 - src.utils.pdf_generator - INFO - ✅ Versión C creada: output/exam_templates/exam_PHYSICS_FINAL_version_C.pdf
+2025-09-26 06:55:32,063 - __main__ - INFO - ✅ 3 versiones creadas

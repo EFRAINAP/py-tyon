@@ -1,0 +1,19 @@
+{
+  "exam_id": "MATH101_MIDTERM",
+  "title": "Examen Parcial de Matemáticas I",
+  "subject": "Matemáticas",
+  "course": "MAT-101",
+  "date": "15/10/2025",
+  "version": "A",
+  "duration_minutes": 90,
+  "total_questions": 30,
+  "instructions": "Lee cuidadosamente cada pregunta antes de responder",
+  "layout": {
+    "questions_per_page": 30,
+    "options_per_question": 5,
+    "options": ["A", "B", "C", "D", "E"],
+    "circle_radius": 3.5,
+    "question_spacing": 7.5,
+    "option_spacing": 14
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "sheet_config": {
+    "format": "standard_25_questions",
+    "description": "Plantilla estándar para 25 preguntas de opción múltiple",
+    "dimensions": {
+      "width": 2480,
+      "height": 3508,
+      "dpi": 300
+    },
+    "layout": {
+      "questions_per_row": 5,
+      "rows_per_page": 5,
+      "total_questions": 25,
+      "options_per_question": ["A", "B", "C", "D", "E"]
+    },
+    "circle_specifications": {
+      "radius": 15,
+      "detection_threshold": 0.6,
+      "min_area": 100,
+      "max_area": 500
+    }
+  },
+  "regions": {
+    "header": {
+      "description": "Área del encabezado con información del examen",
+      "x": 50,
+      "y": 50,
+      "width": 2380,
+      "height": 100
+    },
+    "student_info": {
+      "description": "Área de información del estudiante",
+      "student_id": {
+        "x": 100,
+        "y": 180,
+        "width": 300,
+        "height": 40
+      },
+      "student_name": {
+        "x": 500,
+        "y": 180,
+        "width": 600,
+        "height": 40
+      }
+    },
+    "questions_area": {
+      "description": "Área principal de preguntas",
+      "x": 150,
+      "y": 300,
+      "width": 2180,
+      "height": 2800,
+      "grid_layout": {
+        "start_x": 200,
+        "start_y": 350,
+        "question_spacing_x": 400,
+        "question_spacing_y": 120,
+        "option_spacing": 60
+      }
+    },
+    "instructions": {
+      "description": "Área de instrucciones",
+      "x": 150,
+      "y": 250,
+      "width": 2180,
+      "height": 40
+    }
+  },
+  "validation_rules": {
+    "max_marks_per_question": 1,
+    "allow_blank_answers": true,
+    "require_student_id": false,
+    "min_image_quality": 0.3
+  }
+}

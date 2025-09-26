@@ -1,0 +1,19 @@
+{
+  "exam_id": "PHYSICS_FINAL",
+  "title": "Examen Final de Física",
+  "subject": "Física",
+  "course": "FIS-201",
+  "date": "20/12/2025",
+  "version": "A",
+  "duration_minutes": 120,
+  "total_questions": 50,
+  "instructions": "Utiliza únicamente lápiz HB o 2B. No uses corrector líquido.",
+  "layout": {
+    "questions_per_page": 25,
+    "options_per_question": 4,
+    "options": ["A", "B", "C", "D"],
+    "circle_radius": 4.0,
+    "question_spacing": 8,
+    "option_spacing": 16
+  }
+}

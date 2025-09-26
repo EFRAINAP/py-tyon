@@ -1,0 +1,45 @@
+{
+  "exam_info": {
+    "exam_id": "MATH_101_2025",
+    "version": "A",
+    "total_questions": 25,
+    "date": "2025-09-15",
+    "subject": "Matemáticas",
+    "course": "MAT-101",
+    "duration_minutes": 90
+  },
+  "answer_key": {
+    "1": "B",
+    "2": "A", 
+    "3": "D",
+    "4": "C",
+    "5": "B",
+    "6": "A",
+    "7": "E",
+    "8": "C",
+    "9": "D",
+    "10": "B",
+    "11": "A",
+    "12": "C",
+    "13": "E",
+    "14": "D",
+    "15": "B",
+    "16": "A",
+    "17": "C",
+    "18": "B",
+    "19": "E",
+    "20": "D",
+    "21": "A",
+    "22": "C",
+    "23": "B",
+    "24": "E",
+    "25": "D"
+  },
+  "scoring": {
+    "correct_points": 1,
+    "incorrect_points": -0.25,
+    "blank_points": 0,
+    "max_score": 25,
+    "passing_score": 15
+  }
+}

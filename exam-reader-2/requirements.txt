@@ -1,0 +1,24 @@
+# Exam Reader - Dependencias del proyecto
+# Librerías principales
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+scikit-image>=0.21.0
+PyYAML>=6.0
+
+# Librerías opcionales
+pytesseract>=0.3.10
+pdf2image>=1.16.0
+matplotlib>=3.7.0
+imutils>=0.5.4
+
+# Generador PDF
+reportlab>=4.0.0
+qrcode>=7.4.0
+
+# Utilidades
+pathlib
+json
+logging
+datetime
+argparse
