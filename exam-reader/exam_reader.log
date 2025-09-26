@@ -1,0 +1,158 @@
+2025-09-15 08:55:30,233 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 08:55:30,233 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_sheet.jpg
+2025-09-15 08:55:30,233 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet.jpg
+2025-09-15 08:55:30,254 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_sheet.jpg - Dimensiones: (3508, 2480, 3)
+2025-09-15 08:55:30,491 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_sheet.jpg
+2025-09-15 08:55:30,501 - src.utils.circle_detector - ERROR - Error en detección de círculos Hough: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\hough.cpp:2284: error: (-215:Assertion failed) !_image.empty() && _image.type() == CV_8UC1 && (_image.isMat() || _image.isUMat()) in function 'cv::HoughCircles'
+
+2025-09-15 08:55:30,503 - src.utils.circle_detector - ERROR - Error en detección de círculos por contornos: OpenCV(4.12.0) D:\a\opencv-python\opencv-python\opencv\modules\imgproc\src\thresh.cpp:1633: error: (-2:Unspecified error) in function 'double __cdecl cv::threshold(const class cv::_InputArray &,const class cv::_OutputArray &,double,double,int)'
+> THRESH_OTSU mode:
+>     'src_type == CV_8UC1 || src_type == CV_16UC1'
+> where
+>     'src_type' is 16 (CV_8UC3)
+
+2025-09-15 08:57:03,837 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 08:57:03,837 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_sheet.jpg
+2025-09-15 08:57:03,838 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet.jpg
+2025-09-15 08:57:03,861 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_sheet.jpg - Dimensiones: (3508, 2480, 3)
+2025-09-15 08:57:04,100 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_sheet.jpg
+2025-09-15 08:58:41,850 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 08:58:41,850 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_simple.jpg
+2025-09-15 08:58:41,850 - __main__ - INFO - 🔄 Procesando examen: test_exam_simple.jpg
+2025-09-15 08:58:41,855 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_simple.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 08:58:41,858 - src.utils.image_processor - DEBUG - Imagen preprocesada - Dimensiones: (1000, 800)
+2025-09-15 08:58:41,862 - src.utils.image_processor - DEBUG - Threshold aplicado - Método: adaptive
+2025-09-15 08:58:41,863 - src.utils.image_processor - DEBUG - ✅ Contorno de documento detectado correctamente
+2025-09-15 08:58:41,867 - src.utils.image_processor - DEBUG - Perspectiva corregida - Nueva dimensión: (991, 782, 3)
+2025-09-15 08:58:41,870 - src.utils.image_processor - DEBUG - Imagen redimensionada a: (3508, 2480, 3)
+2025-09-15 08:58:42,003 - src.utils.image_processor - DEBUG - Métricas de calidad calculadas: {'image_sharpness': np.float64(0.023), 'contrast': np.float64(0.115), 'brightness': np.float64(0.97), 'resolution': '2480x3508', 'overall_quality_score': np.float64(0.069)}
+2025-09-15 08:58:42,030 - src.utils.image_processor - DEBUG - Imágenes de debug guardadas para: test_exam_simple
+2025-09-15 08:58:42,031 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_simple.jpg
+2025-09-15 08:58:42,219 - src.utils.circle_detector - DEBUG - Detectados 0 círculos con Hough
+2025-09-15 08:58:42,258 - src.utils.circle_detector - DEBUG - Detectados 2 círculos con contornos
+2025-09-15 08:58:42,259 - src.utils.circle_detector - DEBUG - Círculos fusionados: 2 -> 2
+2025-09-15 08:58:42,260 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 08:58:42,260 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/2 círculos marcados
+2025-09-15 08:58:42,260 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 08:58:42,261 - src.utils.answer_mapper - WARNING - pytesseract no disponible - no se puede extraer ID del estudiante
+2025-09-15 08:58:42,261 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 08:58:42,262 - src.utils.answer_mapper - INFO - No hay clave de respuestas disponible
+2025-09-15 08:58:42,262 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: Unknown
+2025-09-15 08:58:42,263 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_unknown_20250915_085842.json
+2025-09-15 08:58:42,292 - __main__ - DEBUG - Visualización guardada: output\processed_images\test_exam_simple_detections.jpg
+2025-09-15 08:58:42,293 - __main__ - INFO - ✅ Examen procesado exitosamente: test_exam_simple.jpg
+2025-09-15 08:58:59,323 - src.utils.json_generator - INFO - ✅ Clave de respuestas cargada: 25 preguntas
+2025-09-15 08:58:59,323 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 08:58:59,323 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_sheet.jpg
+2025-09-15 08:58:59,323 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet.jpg
+2025-09-15 08:58:59,327 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_sheet.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 08:58:59,490 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_sheet.jpg
+2025-09-15 09:00:27,712 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 09:00:27,713 - __main__ - INFO - 📚 Modo batch: input/sample_images/
+2025-09-15 09:00:27,714 - __main__ - INFO - 🔄 Procesando lote de 3 imágenes
+2025-09-15 09:00:27,714 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet.jpg
+2025-09-15 09:00:27,717 - src.utils.image_processor - INFO - ✅ Imagen cargada: input\sample_images\test_exam_sheet.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:00:27,881 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_sheet.jpg
+2025-09-15 09:00:28,054 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet_realistic.jpg
+2025-09-15 09:00:28,081 - src.utils.image_processor - INFO - ✅ Imagen cargada: input\sample_images\test_exam_sheet_realistic.jpg - Dimensiones: (3508, 2480, 3)
+2025-09-15 09:00:28,124 - src.utils.image_processor - WARNING - Contorno no rectangular detectado (8 puntos)
+2025-09-15 09:00:28,126 - src.utils.image_processor - ERROR - Error en pipeline de procesamiento: module 'numpy' has no attribute 'int0'
+2025-09-15 09:00:28,128 - __main__ - INFO - 🔄 Procesando examen: test_exam_simple.jpg
+2025-09-15 09:00:28,133 - src.utils.image_processor - INFO - ✅ Imagen cargada: input\sample_images\test_exam_simple.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:00:28,301 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_simple.jpg
+2025-09-15 09:00:28,503 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 09:00:28,503 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/2 círculos marcados
+2025-09-15 09:00:28,504 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 09:00:28,504 - src.utils.answer_mapper - WARNING - pytesseract no disponible - no se puede extraer ID del estudiante
+2025-09-15 09:00:28,505 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 09:00:28,505 - src.utils.answer_mapper - INFO - No hay clave de respuestas disponible
+2025-09-15 09:00:28,505 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: Unknown
+2025-09-15 09:00:28,506 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_unknown_20250915_090028.json
+2025-09-15 09:00:28,536 - __main__ - INFO - ✅ Examen procesado exitosamente: test_exam_simple.jpg
+2025-09-15 09:00:28,538 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_student_001_20250915_090028.json
+2025-09-15 09:00:28,539 - src.utils.json_generator - INFO - ✅ Lote procesado: 1 exámenes, resumen guardado en: output\results\batch_summary_20250915_090028.json
+2025-09-15 09:00:28,541 - src.utils.json_generator - INFO - ✅ Resumen CSV guardado en: output\results\exam_results_summary_20250915_090028.csv
+2025-09-15 09:00:28,541 - __main__ - INFO - ✅ Lote procesado: 1 exitosos, 2 fallidos
+2025-09-15 09:41:57,938 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 09:41:57,938 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_simple.jpg
+2025-09-15 09:41:57,938 - __main__ - INFO - 🔄 Procesando examen: test_exam_simple.jpg
+2025-09-15 09:41:57,943 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_simple.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:41:58,107 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_simple.jpg
+2025-09-15 09:41:58,330 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 09:41:58,330 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/2 círculos marcados
+2025-09-15 09:41:58,330 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 09:41:58,331 - src.utils.answer_mapper - WARNING - pytesseract no disponible - no se puede extraer ID del estudiante
+2025-09-15 09:41:58,331 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 09:41:58,331 - src.utils.answer_mapper - INFO - No hay clave de respuestas disponible
+2025-09-15 09:41:58,332 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: Unknown
+2025-09-15 09:41:58,332 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_unknown_20250915_094158.json
+2025-09-15 09:41:58,333 - __main__ - INFO - ✅ Examen procesado exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:19,017 - src.utils.json_generator - INFO - ✅ Clave de respuestas cargada: 25 preguntas
+2025-09-15 09:42:19,017 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 09:42:19,018 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_simple.jpg
+2025-09-15 09:42:19,018 - __main__ - INFO - 🔄 Procesando examen: test_exam_simple.jpg
+2025-09-15 09:42:19,022 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_simple.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:42:19,163 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:19,369 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 09:42:19,370 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/2 círculos marcados
+2025-09-15 09:42:19,370 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 09:42:19,370 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 09:42:19,370 - src.utils.answer_mapper - ERROR - Error calculando puntuación: float division by zero
+2025-09-15 09:42:19,370 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: 12345
+2025-09-15 09:42:19,371 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_12345_20250915_094219.json
+2025-09-15 09:42:19,372 - __main__ - INFO - ✅ Examen procesado exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:30,362 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 09:42:30,362 - __main__ - INFO - 🎯 Modo imagen única: input/sample_images/test_exam_simple.jpg
+2025-09-15 09:42:30,363 - __main__ - INFO - 🔄 Procesando examen: test_exam_simple.jpg
+2025-09-15 09:42:30,367 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/sample_images/test_exam_simple.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:42:30,530 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:30,728 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 09:42:30,728 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/2 círculos marcados
+2025-09-15 09:42:30,728 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 09:42:30,729 - src.utils.answer_mapper - WARNING - pytesseract no disponible - no se puede extraer ID del estudiante
+2025-09-15 09:42:30,729 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 09:42:30,729 - src.utils.answer_mapper - INFO - No hay clave de respuestas disponible
+2025-09-15 09:42:30,730 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: Unknown
+2025-09-15 09:42:30,730 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_unknown_20250915_094230.json
+2025-09-15 09:42:30,762 - __main__ - INFO - ✅ Examen procesado exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:45,943 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 09:42:45,943 - __main__ - INFO - 📚 Modo batch: input/sample_images/
+2025-09-15 09:42:45,944 - __main__ - INFO - 🔄 Procesando lote de 3 imágenes
+2025-09-15 09:42:45,944 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet.jpg
+2025-09-15 09:42:45,948 - src.utils.image_processor - INFO - ✅ Imagen cargada: input\sample_images\test_exam_sheet.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:42:46,087 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_sheet.jpg
+2025-09-15 09:42:46,261 - __main__ - INFO - 🔄 Procesando examen: test_exam_sheet_realistic.jpg
+2025-09-15 09:42:46,291 - src.utils.image_processor - INFO - ✅ Imagen cargada: input\sample_images\test_exam_sheet_realistic.jpg - Dimensiones: (3508, 2480, 3)
+2025-09-15 09:42:46,337 - src.utils.image_processor - WARNING - Contorno no rectangular detectado (8 puntos)
+2025-09-15 09:42:46,491 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_sheet_realistic.jpg
+2025-09-15 09:42:46,683 - __main__ - INFO - 🔄 Procesando examen: test_exam_simple.jpg
+2025-09-15 09:42:46,689 - src.utils.image_processor - INFO - ✅ Imagen cargada: input\sample_images\test_exam_simple.jpg - Dimensiones: (1000, 800, 3)
+2025-09-15 09:42:46,858 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:47,057 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 09:42:47,058 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/2 círculos marcados
+2025-09-15 09:42:47,058 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 09:42:47,059 - src.utils.answer_mapper - WARNING - pytesseract no disponible - no se puede extraer ID del estudiante
+2025-09-15 09:42:47,059 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 09:42:47,059 - src.utils.answer_mapper - INFO - No hay clave de respuestas disponible
+2025-09-15 09:42:47,059 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: Unknown
+2025-09-15 09:42:47,060 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_unknown_20250915_094247.json
+2025-09-15 09:42:47,060 - __main__ - INFO - ✅ Examen procesado exitosamente: test_exam_simple.jpg
+2025-09-15 09:42:47,063 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_student_001_20250915_094247.json
+2025-09-15 09:42:47,064 - src.utils.json_generator - INFO - ✅ Lote procesado: 1 exámenes, resumen guardado en: output\results\batch_summary_20250915_094247.json
+2025-09-15 09:42:47,066 - src.utils.json_generator - INFO - ✅ Resumen CSV guardado en: output\results\exam_results_summary_20250915_094247.csv
+2025-09-15 09:42:47,066 - __main__ - INFO - ✅ Lote procesado: 1 exitosos, 2 fallidos
+2025-09-15 09:54:41,100 - src.utils.json_generator - INFO - ✅ Clave de respuestas cargada: 25 preguntas
+2025-09-15 09:54:41,100 - __main__ - INFO - ✅ Exam Reader inicializado correctamente
+2025-09-15 09:54:41,100 - __main__ - INFO - 🎯 Modo imagen única: input/scanned_exams/prueba.jpg
+2025-09-15 09:54:41,101 - __main__ - INFO - 🔄 Procesando examen: prueba.jpg
+2025-09-15 09:54:41,104 - src.utils.image_processor - INFO - ✅ Imagen cargada: input/scanned_exams/prueba.jpg - Dimensiones: (1008, 720, 3)
+2025-09-15 09:54:41,272 - src.utils.image_processor - INFO - ✅ Imagen procesada exitosamente: prueba.jpg
+2025-09-15 09:54:41,744 - src.utils.circle_detector - INFO - Organizadas 0 regiones de respuesta
+2025-09-15 09:54:41,744 - src.utils.circle_detector - INFO - ✅ Análisis completado: 0 preguntas, 0/25 círculos marcados
+2025-09-15 09:54:41,744 - src.utils.answer_mapper - INFO - Mapeadas 0 respuestas
+2025-09-15 09:54:41,745 - src.utils.answer_mapper - WARNING - pytesseract no disponible - no se puede extraer ID del estudiante
+2025-09-15 09:54:41,745 - src.utils.answer_mapper - ERROR - Error en validación: division by zero
+2025-09-15 09:54:41,746 - src.utils.answer_mapper - ERROR - Error calculando puntuación: float division by zero
+2025-09-15 09:54:41,746 - src.utils.answer_mapper - INFO - ✅ Resultado del examen creado para estudiante: Unknown
+2025-09-15 09:54:41,747 - src.utils.json_generator - INFO - ✅ Resultado guardado en: output\results\exam_result_unknown_20250915_095441.json
+2025-09-15 09:54:41,780 - __main__ - INFO - ✅ Examen procesado exitosamente: prueba.jpg

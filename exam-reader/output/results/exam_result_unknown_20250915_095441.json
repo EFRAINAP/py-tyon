@@ -1,0 +1,27 @@
+{
+  "student_id": null,
+  "exam_id": null,
+  "responses": {},
+  "analysis": {
+    "total_questions": 0,
+    "answered": 0,
+    "blank": 0,
+    "multiple_marks": 0,
+    "score": 0.0,
+    "percentage": 0.0
+  },
+  "quality_flags": {
+    "image_quality": "poor",
+    "alignment_score": 0.072,
+    "warnings": [
+      "Error en validación: division by zero"
+    ]
+  },
+  "metadata": {
+    "student_id": null,
+    "exam_id": null,
+    "processed_timestamp": "2025-09-15T09:54:41.746389",
+    "image_file": "prueba.jpg",
+    "processing_version": "1.0.0"
+  }
+}

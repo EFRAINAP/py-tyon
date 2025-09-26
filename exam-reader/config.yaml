@@ -1,0 +1,49 @@
+# Configuración principal del Exam Reader
+project:
+  name: "Exam Reader"
+  version: "1.0.0"
+  description: "Sistema automático de lectura de hojas de respuestas"
+
+# Configuración de detección de círculos
+detection:
+  circle_threshold: 0.6           # Umbral para círculo marcado (0-1)
+  min_circle_area: 100            # Área mínima de círculo válido (px²)
+  max_circle_area: 500            # Área máxima de círculo válido (px²)
+  gaussian_blur: [5, 5]           # Kernel para filtro Gaussiano
+  adaptive_threshold_C: 2         # Constante para threshold adaptativo
+  morphology_kernel: [3, 3]       # Kernel para operaciones morfológicas
+  perspective_tolerance: 0.02     # Tolerancia para corrección perspectiva
+
+# Configuración de imagen
+image:
+  target_width: 2480              # Ancho objetivo después del redimensionado
+  target_height: 3508             # Alto objetivo después del redimensionado
+  min_dpi: 300                    # DPI mínimo recomendado
+  max_file_size_mb: 50            # Tamaño máximo de archivo en MB
+
+# Configuración de logging
+logging:
+  level: "INFO"                   # Nivel de log: DEBUG, INFO, WARNING, ERROR
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file_output: true               # Guardar logs en archivo
+  console_output: true            # Mostrar logs en consola
+
+# Configuración de directorios
+directories:
+  input: "input/scanned_exams"
+  output: "output/results"
+  templates: "templates"
+  processed_images: "output/processed_images"
+  answer_keys: "answer_keys"
+
+# Configuración de calidad
+quality:
+  min_image_sharpness: 0.3        # Nitidez mínima aceptable (0-1)
+  min_alignment_accuracy: 0.7     # Precisión de alineación mínima (0-1)
+  min_detection_confidence: 0.5   # Confianza mínima en detección (0-1)
+
+# Configuración de scoring (opcional)
+scoring:
+  correct_points: 1               # Puntos por respuesta correcta
+  incorrect_points: -0.25         # Puntos por respuesta incorrecta
+  blank_points: 0                 # Puntos por respuesta en blanco
